@@ -17,6 +17,22 @@ LAB.newsLimit = 4; // 처음에 보여줄 개수
 
 LAB.news = [
   {
+    date: "2026-11-20",
+    tag: "AI 가속기",
+    title: "ACM SAC 2027 논문 채택: CoKmer (Embedded Systems 트랙)",
+    summary: "CPU–FPGA 협력 방식의 k-mer counting 가속 연구 \"CoKmer\"가 ACM SAC 2027 Embedded Systems(EMBS) 트랙 정규 논문으로 채택되었습니다. 축하합니다!",
+    body:
+      "<p><strong>CoKmer: Cooperative CPU–FPGA Acceleration of Exact k-mer Counting</strong><br>" +
+      "Junhyung Kim*, Jaeyong Cho*, Dukyun Nam, Yongtae Kim, Jeonggeun Kim*<br>" +
+      "<em>Proceedings of the 42nd ACM/SIGAPP Symposium on Applied Computing (SAC), 2027</em> (Accepted, Embedded Systems track, regular paper)</p>" +
+      "<p>유전체 분석의 기본 단계인 정확한(exact) k-mer counting을 호스트 CPU와 FPGA(Alveo U50)가 나누어 가속합니다. FPGA는 HBM 위에서 k-mer 추출(Extract)과 분할(Partition)을 맡고, 호스트는 그 결과를 받아 개수를 셉니다.</p>" +
+      "<p>학회는 2027년 4월 5–9일 광주에서 열립니다. 연관 연구: <a href=\"research.html#detail-ai-accelerator\">Bio-PIM</a></p>",
+    image: "assets/img/news/sac2027-cokmer.png",
+    imageHover: "assets/img/news/sac2027-cokmer-color.png",
+    imageFit: "contain",
+    imageAlt: "CoKmer 구조도: 호스트의 Reader, Lane, Count window, Counter와 Alveo U50의 HBM, Extract CU, Partition CU가 PCIe로 연결됨"
+  },
+  {
     date: "2026-07-28",
     tag: "국방AX",
     title: "안재원 학생 (석사과정), 과학기술전문사관 2기생 최종 합격",

@@ -20,7 +20,7 @@ LAB.news = [
     date: "2026-11-20",
     tag: "AI 가속기",
     title: "ACM SAC 2027 논문 채택: CoKmer (Embedded Systems 트랙)",
-    summary: "CPU–FPGA 협력 방식의 k-mer counting 가속 연구 \"CoKmer\"가 ACM SAC 2027 Embedded Systems(EMBS) 트랙 정규 논문으로 채택되었습니다. 축하합니다!",
+    summary: "CPU–FPGA 협력 방식의 k-mer counting 가속 연구 \"CoKmer\"가 ACM SAC 2027 Embedded Systems(EMBS) 트랙 정규 논문으로 채택되었습니다. 김준형, 조재용 학생 축하합니다!",
     body:
       "<p><strong>CoKmer: Cooperative CPU–FPGA Acceleration of Exact k-mer Counting</strong><br>" +
       "Junhyung Kim*, Jaeyong Cho*, Dukyun Nam, Yongtae Kim, Jeonggeun Kim*<br>" +

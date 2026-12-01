@@ -9,7 +9,7 @@
  * - emailImage: 메일 주소 이미지 (tools/email_image.py 로 생성, 주소를 직접 적지 마세요)
  * - compact: true 인 그룹은 사진 없이 한 줄 목록으로 표시됩니다.
  * - subgroups: [{ title, members }] 로 그룹 안을 소제목별로 나눌 수 있습니다 (예: Alumni → Graduates / Former Interns).
- * - badges: 설명 아래 작게 붙는 로고 [{ name, logo, height }] (주요 펀딩, 수상, 선발 기록 등). height 는 선택 (기본 40px, 가로로 긴 로고는 줄여서)
+ * - badges: 설명 아래 작게 붙는 로고 (pi 에도 쓸 수 있음) [{ name, logo, height }] (주요 펀딩, 수상, 선발 기록 등). height 는 선택 (기본 40px, 가로로 긴 로고는 줄여서)
  */
 window.LAB = window.LAB || {};
 
@@ -25,6 +25,11 @@ LAB.people = {
     photoFit: "contain",
     bio: "",
     research: ["Processing-in-Memory", "GPU & Processor Architecture", "Defense M&S (Modeling & Simulation), LLM w/ M&S", "Copyright & AI-Generated Content"],
+    badges: [
+      { name: "Asimov's Lawbringers", logo: "assets/img/badges/asimovs-lawbringers.png" },
+      { name: "The Professors", logo: "assets/img/badges/the-professors.png" },
+      { name: "Abyss Gazers", logo: "assets/img/badges/abyss-gazers.png" }
+    ],
     links: []
   },
   groups: [
@@ -47,8 +52,6 @@ LAB.people = {
         {
           name: "김준형",
           role: "PIM 랩장",
-          nameEn: "Junhyung Kim",
-          aliases: ["Junhyung Kim"],
           period: "Dec. 2024 – Present",
           research: ["BioPIM", "Processing-in-Memory", "FPGA", "HLS"],
           badges: [
@@ -83,8 +86,6 @@ LAB.people = {
         },
         {
           name: "조재용",
-          nameEn: "Jaeyong Cho",
-          aliases: ["Jaeyong Cho"],
           period: "Dec. 2024 – Present",
           research: ["BioPIM, Processing-in-Memory", "FPGA", "HLS"],
           badges: [

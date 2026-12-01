@@ -823,6 +823,8 @@ img.avatar-line { object-fit: contain; filter: none; padding: 2%; }
 .pi { display: grid; grid-template-columns: 168px minmax(0, 1fr); gap: clamp(20px, 4vw, 48px); align-items: start; }
 .pi:has(.pi-badges) { grid-template-columns: 168px minmax(0, 1fr) minmax(0, 0.8fr); }   /* 뱃지가 있으면 오른쪽에 세 번째 칸 */
 .pi-badges .member-badges { margin-top: 0.4rem; gap: 1rem 1.1rem; }
+.member-badges li { flex: none; }                 /* 뱃지는 줄어들지 않고, 칸이 모자라면 다음 줄로 */
+.pi-badges .member-badges img { max-width: none; }
 .pi .avatar { --size: 168px; }
 .pi h3 { font-size: clamp(1.5rem, 2.4vw, 2rem); letter-spacing: -0.03em; }
 .name-en { margin-left: 0.3rem; color: var(--text-2); font-size: 0.55em; letter-spacing: 0; }

@@ -594,9 +594,10 @@
         (pi.title ? '<p class="caps pi-title">' + esc(pi.title) + "</p>" : "") +
         (pi.bio ? '<p class="prose">' + pi.bio + "</p>" : "") +
         (pi.research && pi.research.length ? '<div class="info-block"><p class="caps">Research interests</p>' + arrowList(pi.research.map(esc)) + "</div>" : "") +
-        badgeRow(pi) +
         (links.length ? '<ul class="inline-links">' + links.join("") + "</ul>" : "") +
-        "</div></div></section>";
+        "</div>" +
+        (pi.badges && pi.badges.length ? '<div class="pi-badges">' + badgeRow(pi) + "</div>" : "") +   // 오른쪽 세 번째 칸: 뱃지 모음 (늘어나면 줄바꿈)
+        "</div></section>";
     }
     // 그룹은 members 하나로 쓰거나, subgroups: [{ title, members }] 로 소제목별로 나눌 수 있음
     const subsOf = (g) => (g.subgroups && g.subgroups.length ? g.subgroups : [{ title: "", members: g.members || [] }])

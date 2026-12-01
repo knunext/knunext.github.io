@@ -150,20 +150,22 @@
       .join("");
   }
   // Sponsors 로고 칸 (연구 주제, 뉴스 공용). showEmpty 가 true 면 로고가 없을 때 빈 칸을 보여줌
-  function sponsorBlock(list, showEmpty, cls, label) {
+  // color: true 이면 색상판(logoColor)이 있는 로고는 그것을 흰 칸 위에 씀 (연구 주제 슬라이드)
+  function sponsorBlock(list, showEmpty, cls, label, color) {
     const items = (list || []).filter((x) => x && (x.logo || x.name));
     if (!items.length && !showEmpty) return "";
     const one = (x) => {
-      const inner = x.logo ? '<img src="' + esc(x.logo) + '" alt="' + esc(x.name || "") + '" loading="lazy">' : '<span class="caps">' + esc(x.name) + "</span>";
-      return "<li>" + (x.url ? '<a class="sponsor" href="' + esc(x.url) + '">' + inner + "</a>" : '<span class="sponsor">' + inner + "</span>") + "</li>";
+      const col = color && x.logoColor, src = col ? x.logoColor : x.logo, k = "sponsor" + (col ? " sponsor-color" : "");
+      const inner = src ? '<img src="' + esc(src) + '" alt="' + esc(x.name || "") + '" loading="lazy">' : '<span class="caps">' + esc(x.name) + "</span>";
+      return "<li>" + (x.url ? '<a class="' + k + '" href="' + esc(x.url) + '">' + inner + "</a>" : '<span class="' + k + '">' + inner + "</span>") + "</li>";
     };
     return '<div class="info-block sponsor-block' + (cls ? " " + cls : "") + '"><p class="caps">' + esc(label || "Sponsors") + '</p><ul class="sponsor-logos">' +
       (items.length ? items.map(one).join("") : '<li><span class="sponsor sponsor-empty caps" aria-label="로고 자리">Logo</span></li>') +
       "</ul></div>";
   }
   // Partners (공동연구기관·협력 대학) 로고 칸: 지정된 항목에만 표시
-  function partnerBlock(list, cls) {
-    return sponsorBlock(list, false, "partner-block" + (cls ? " " + cls : ""), "Partners");
+  function partnerBlock(list, cls, color) {
+    return sponsorBlock(list, false, "partner-block" + (cls ? " " + cls : ""), "Partners", color);
   }
   // 연구실 위치 안내: 로고와 호실(위), 약도와 표(왼쪽), 항공사진(오른쪽). 사진의 건물과 표의 행이 서로 연결되어 강조됨
   function locationBlock(Lc) {
@@ -451,7 +453,7 @@
         (t.description ? '<p class="prose">' + t.description + "</p>" : "") +
         (t.note ? '<p class="note"><span class="caps">Notice</span> ' + t.note + "</p>" : "") +
         lists(t.lists) +
-        '<div class="sd-logos">' + sponsorBlock(t.sponsors, R.showEmptySponsor !== false) + partnerBlock(t.partners) + "</div>" +
+        '<div class="sd-logos">' + sponsorBlock(t.sponsors, R.showEmptySponsor !== false, "", "", true) + partnerBlock(t.partners, "", true) + "</div>" +
         "</div></div>" +
         "</article>"
     ).join("");
@@ -577,6 +579,11 @@
     setHTML("#page-intro", P.intro || "");
     let html = "";
     let n = 0;
+    // 이름 아래 작은 로고 줄 (교수·학생 공통)
+    const badgeRow = (m) => (m.badges && m.badges.length
+      ? '<ul class="member-badges">' + m.badges.map((x) =>
+          '<li title="' + esc(x.name || "") + '"><img src="' + esc(x.logo) + '" alt="' + esc(x.name || "") + '" loading="lazy"' + (x.height ? ' style="height:' + Number(x.height) + 'px"' : "") + "></li>").join("") + "</ul>"
+      : "");
     if (P.pi) {
       const pi = P.pi;
       const links = (pi.links || []).map((l) => '<li><a href="' + esc(l.url) + '">' + esc(l.label) + "</a></li>");
@@ -587,16 +594,13 @@
         (pi.title ? '<p class="caps pi-title">' + esc(pi.title) + "</p>" : "") +
         (pi.bio ? '<p class="prose">' + pi.bio + "</p>" : "") +
         (pi.research && pi.research.length ? '<div class="info-block"><p class="caps">Research interests</p>' + arrowList(pi.research.map(esc)) + "</div>" : "") +
+        badgeRow(pi) +
         (links.length ? '<ul class="inline-links">' + links.join("") + "</ul>" : "") +
         "</div></div></section>";
     }
     // 그룹은 members 하나로 쓰거나, subgroups: [{ title, members }] 로 소제목별로 나눌 수 있음
     const subsOf = (g) => (g.subgroups && g.subgroups.length ? g.subgroups : [{ title: "", members: g.members || [] }])
       .filter((sg) => sg.members && sg.members.length);
-    const badgeRow = (m) => (m.badges && m.badges.length
-      ? '<ul class="member-badges">' + m.badges.map((x) =>
-          '<li title="' + esc(x.name || "") + '"><img src="' + esc(x.logo) + '" alt="' + esc(x.name || "") + '" loading="lazy"' + (x.height ? ' style="height:' + Number(x.height) + 'px"' : "") + "></li>").join("") + "</ul>"
-      : "");
     const compactList = (ms) => '<ul class="alumni">' + ms.map((m) =>
       '<li><p class="member-name">' + esc(m.name) + "</p>" +
       '<p class="caps member-meta">' + [m.period, m.now].filter(Boolean).map(esc).join(" / ") + "</p>" +

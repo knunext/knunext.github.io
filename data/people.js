@@ -26,9 +26,9 @@ LAB.people = {
     bio: "",
     research: ["Processing-in-Memory", "GPU & Processor Architecture", "Defense M&S (Modeling & Simulation), LLM w/ M&S", "Copyright & AI-Generated Content"],
     badges: [
-      { name: "Asimov's Lawbringers", logo: "assets/img/badges/asimovs-lawbringers.png" },
-      { name: "The Professors", logo: "assets/img/badges/the-professors.png" },
-      { name: "Abyss Gazers", logo: "assets/img/badges/abyss-gazers.png" }
+      { name: "Asimov's Lawbringers", logo: "assets/img/badges/asimovs-lawbringers.png", height: 60 },
+      { name: "The Professors", logo: "assets/img/badges/the-professors.png", height: 60 },
+      { name: "Abyss Gazers", logo: "assets/img/badges/abyss-gazers.png", height: 60 }
     ],
     links: []
   },

@@ -101,7 +101,8 @@ LAB.publications = [
     authors: ["Junhyung Kim*", "Jaeyong Cho*", "Dukyun Nam", "Yongtae Kim", "Jeonggeun Kim*"],
     title: "CoKmer: Cooperative CPU–FPGA Acceleration of Exact k-mer Counting",
     venue: "Proceedings of the 42nd ACM/SIGAPP Symposium on Applied Computing (SAC)",
-    details: "Embedded Systems (EMBS) track, regular paper, 2027",
+    details: "2027",
+    note: "Embedded Systems (EMBS) track, regular paper",
     status: "Accepted",
     links: {}
   },

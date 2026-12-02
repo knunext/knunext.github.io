@@ -26,10 +26,10 @@ LAB.people = {
     bio: "",
     research: ["Processing-in-Memory", "GPU & Processor Architecture", "Defense M&S (Modeling & Simulation), LLM w/ M&S", "Copyright & AI-Generated Content"],
     badges: [
-      { name: "NextGen Lab", logo: "assets/img/badges/nextgen-lab.png", height: 80 },
-      { name: "Asimov's Lawbringers", logo: "assets/img/badges/asimovs-lawbringers.png", height: 80 },
-      { name: "The Professors", logo: "assets/img/badges/the-professors.png", height: 80 },
-      { name: "Abyss Gazers", logo: "assets/img/badges/abyss-gazers.png", height: 80 }
+      { name: "NextGen Lab", logo: "assets/img/badges/nextgen-lab.png", height: 60 },
+      { name: "Asimov's Lawbringers", logo: "assets/img/badges/asimovs-lawbringers.png", height: 60 },
+      { name: "The Professors", logo: "assets/img/badges/the-professors.png", height: 60 },
+      { name: "Abyss Gazers", logo: "assets/img/badges/abyss-gazers.png", height: 60 }
     ],
     links: []
   },
@@ -53,6 +53,7 @@ LAB.people = {
         {
           name: "김준형",
           role: "PIM 랩장",
+          aliases: ["Junhyung Kim"],
           period: "Dec. 2024 – Present",
           research: ["BioPIM", "Processing-in-Memory", "FPGA", "HLS"],
           badges: [
@@ -87,6 +88,7 @@ LAB.people = {
         },
         {
           name: "조재용",
+          aliases: ["Jaeyong Cho"],
           period: "Dec. 2024 – Present",
           research: ["BioPIM, Processing-in-Memory", "FPGA", "HLS"],
           badges: [

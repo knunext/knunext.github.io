@@ -44,6 +44,16 @@ LAB.ongoingWork = [
     tags: ["BK1"],
     scope: "international",
     authors: ["Anonymous-authors", "Jeonggeun Kim*"],
+    title: "Designing a HBM-based FPGA Accelerator for K-mer Counting Operations",
+    venue: "IntlConf",
+    details: "2026",
+    links: {}
+  },
+  {
+    status: "In Preparation",
+    tags: ["BK1"],
+    scope: "international",
+    authors: ["Anonymous-authors", "Jeonggeun Kim*"],
     title: "CombatBench: Combat Scenario-based Benchmarks for Military Decision Making Process",
     venue: "IntlConf",
     details: "2026",
@@ -71,18 +81,21 @@ LAB.ongoingWork = [
 ];
 
 LAB.publications = [
-  // ---------- 2026 ----------
+  // ---------- 2027 ----------
   {
     year: 2027,
     scope: "international",
-    tags: ["BK1"],
-    authors: ["Junhyung Kim*", "Jaeyong Cho*", "Dukyun Nam", "Yongtae Kim", "Jeonggeun Kim*"],
-    title: "CoKmer: Cooperative CPU–FPGA Acceleration of Exact k-mer Counting",
-    venue: "Proceedings of the 42nd ACM/SIGAPP Symposium on Applied Computing (SAC)",
+    tags: ["BK4", "ICORE-A*", "KIISE-S"],
+    authors: ["Sardar Jaffar Ali", "Syed M. Raza", "Jong Taek Lee", "Jeonggeun Kim", "Byungchul Tak"],
+    title: "GUIDE: Gain- and Utility-Informed On-Demand Collaboration for Heterogeneous Federated Medical Learning",
+    venue: "Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)",
     details: "2027",
     status: "Accepted",
+    note: "Acceptance rate: 13.2% (5,545/42,024)",
     links: {}
   },
+
+  // ---------- 2026 ----------
   {
     year: 2026,
     scope: "international",

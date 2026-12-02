@@ -86,12 +86,23 @@ LAB.publications = [
     year: 2027,
     scope: "international",
     tags: ["BK4", "ICORE-A*", "KIISE-S"],
-    authors: ["Sardar Jaffar Ali", "Syed M. Raza", "Jong Taek Lee", "Jeonggeun Kim", "Byungchul Tak"],
+    authors: ["Sardar Jaffar Ali", "Syed M. Raza", "Jong Taek Lee", "Jeonggeun Kim", "Byungchul Tak*"],
     title: "GUIDE: Gain- and Utility-Informed On-Demand Collaboration for Heterogeneous Federated Medical Learning",
     venue: "Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)",
     details: "2027",
     status: "Accepted",
     note: "Acceptance rate: 13.2% (5,545/42,024)",
+    links: {}
+  },
+  {
+    year: 2027,
+    scope: "international",
+    tags: ["BK1"],
+    authors: ["Junhyung Kim*", "Jaeyong Cho*", "Dukyun Nam", "Yongtae Kim", "Jeonggeun Kim*"],
+    title: "CoKmer: Cooperative CPU–FPGA Acceleration of Exact k-mer Counting",
+    venue: "Proceedings of the 42nd ACM/SIGAPP Symposium on Applied Computing (SAC)",
+    details: "Embedded Systems (EMBS) track, regular paper, 2027",
+    status: "Accepted",
     links: {}
   },
 
